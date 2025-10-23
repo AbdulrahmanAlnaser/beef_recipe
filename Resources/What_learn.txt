@@ -1,0 +1,23 @@
+HTML:
+
+Semantic structure with headings, lists, and sections
+
+Clear and descriptive class naming
+
+Organizing content logically (header, info, ingredients, instructions, tips, nutrition)
+
+
+
+CSS:
+
+Using CSS Grid and Flexbox for layout
+
+Responsive design with media queries
+
+Hover effects and transitions for interactivity
+
+Styling with gradients, shadows, and rounded corners
+
+Using custom fonts and text styling
+
+Using backdrop-filter for blur effects
